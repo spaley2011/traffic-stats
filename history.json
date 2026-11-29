@@ -79,6 +79,10 @@
     "2026-11-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "spaley2011/debpak": {
@@ -161,6 +165,10 @@
     "2026-11-27": {
       "count": 5,
       "uniques": 3
+    },
+    "2026-11-28": {
+      "count": 4,
+      "uniques": 2
     }
   },
   "spaley2011/dotfiles": {
@@ -243,6 +251,10 @@
     "2026-11-28": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-29": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "spaley2011/traffic-stats": {
@@ -319,6 +331,10 @@
       "uniques": 0
     },
     "2026-11-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-28": {
       "count": 0,
       "uniques": 0
     }
