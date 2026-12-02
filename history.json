@@ -91,6 +91,10 @@
     "2026-11-30": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-01": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "spaley2011/debpak": {
@@ -184,6 +188,10 @@
     },
     "2026-11-30": {
       "count": 3,
+      "uniques": 1
+    },
+    "2026-12-01": {
+      "count": 4,
       "uniques": 1
     }
   },
@@ -279,6 +287,10 @@
     "2026-12-01": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-02": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "spaley2011/hackrov-control": {
@@ -335,8 +347,8 @@
       "uniques": 0
     },
     "2026-12-01": {
-      "count": 0,
-      "uniques": 0
+      "count": 7,
+      "uniques": 1
     }
   },
   "spaley2011/hackrov-esc-tester": {
@@ -393,6 +405,10 @@
       "uniques": 0
     },
     "2026-12-01": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-02": {
       "count": 0,
       "uniques": 0
     }
@@ -483,6 +499,10 @@
       "uniques": 0
     },
     "2026-11-30": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-01": {
       "count": 0,
       "uniques": 0
     }
